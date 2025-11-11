@@ -1,0 +1,6 @@
+# jupyterlab
+# jupyterlab-widgets
+numpy
+# ipykernel
+matplotlib
+# ipywidgets
